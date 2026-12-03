@@ -1,4 +1,488 @@
 [
+  {
+    "slug": "aros-bimba",
+    "nombre": "Aros Bimba",
+    "precio": "$15.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Blanco",
+    "categoria": "Aros",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/aros-bimba/aros-bimba-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-bimba/aros-bimba-01.jpg",
+      "assets/productos/aros-bimba/aros-bimba-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-map",
+    "nombre": "Aros Map",
+    "precio": "$15.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Blanco",
+    "categoria": "Aros",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/aros-map/aros-map-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-map/aros-map-01.jpg",
+      "assets/productos/aros-map/aros-map-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-hilly",
+    "nombre": "Aros Hilly",
+    "precio": "$15.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Blanco",
+    "categoria": "Aros",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/aros-hilly/aros-hilly-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-hilly/aros-hilly-01.jpg",
+      "assets/productos/aros-hilly/aros-hilly-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-jill",
+    "nombre": "Aros Jill",
+    "precio": "$15.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Aros",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/aros-jill/aros-jill-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-jill/aros-jill-01.jpg",
+      "assets/productos/aros-jill/aros-jill-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-clik",
+    "nombre": "Aros Clik",
+    "precio": "$15.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Aros",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/aros-clik/aros-clik-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-clik/aros-clik-01.jpg",
+      "assets/productos/aros-clik/aros-clik-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-stark",
+    "nombre": "Aros Stark",
+    "precio": "$15.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Aros",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/aros-stark/aros-stark-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-stark/aros-stark-01.jpg",
+      "assets/productos/aros-stark/aros-stark-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-yin",
+    "nombre": "Aros Yin",
+    "precio": "$15.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Aros",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/aros-yin/aros-yin-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-yin/aros-yin-01.jpg",
+      "assets/productos/aros-yin/aros-yin-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-flopy-plateados",
+    "nombre": "Aros Flopy Plateados",
+    "precio": "$15.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Aros",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/aros-flopy-plateados/aros-flopy-plateados-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-flopy-plateados/aros-flopy-plateados-01.jpg",
+      "assets/productos/aros-flopy-plateados/aros-flopy-plateados-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-gold",
+    "nombre": "Aros Gold",
+    "precio": "$12.000",
+    "descripcion": "Aros con función clic.",
+    "material": "Acero Dorado",
+    "categoria": "Aros",
+    "subcategoria": "Acero Dorado",
+    "imagenPrincipal": "assets/productos/aros-gold/aros-gold-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-gold/aros-gold-01.jpg",
+      "assets/productos/aros-gold/aros-gold-02.jpg",
+      "assets/productos/aros-gold/aros-gold-03.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "aros-hoja",
+    "nombre": "Aros Hoja",
+    "precio": "$17.000",
+    "descripcion": "Aros de acero dorado.",
+    "material": "Acero Dorado",
+    "categoria": "Aros",
+    "subcategoria": "Acero Dorado",
+    "imagenPrincipal": "assets/productos/aros-hoja/aros-hoja-01.jpg",
+    "imagenes": [
+      "assets/productos/aros-hoja/aros-hoja-01.jpg",
+      "assets/productos/aros-hoja/aros-hoja-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "cuff-trep-plateado",
+    "nombre": "Cuff Trep Plateado",
+    "precio": "$8.000",
+    "descripcion": "Aro sin perforación, regulable.",
+    "material": "Acero Blanco",
+    "categoria": "Aros",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/cuff-trep-plateado/cuff-trep-plateado-01.jpg",
+    "imagenes": [
+      "assets/productos/cuff-trep-plateado/cuff-trep-plateado-01.jpg",
+      "assets/productos/cuff-trep-plateado/cuff-trep-plateado-02.jpg",
+      "assets/productos/cuff-trep-plateado/cuff-trep-plateado-03.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "cuff-litt",
+    "nombre": "Cuff Litt",
+    "precio": "$8.000",
+    "descripcion": "Aro sin perforación, regulable.",
+    "material": "Acero Blanco",
+    "categoria": "Aros",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/cuff-litt/cuff-litt-01.jpg",
+    "imagenes": [
+      "assets/productos/cuff-litt/cuff-litt-01.jpg",
+      "assets/productos/cuff-litt/cuff-litt-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "cuff-trep-dorado",
+    "nombre": "Cuff Trep Dorado",
+    "precio": "$8.000",
+    "descripcion": "Aro sin perforación, regulable.",
+    "material": "Acero Dorado",
+    "categoria": "Aros",
+    "subcategoria": "Acero Dorado",
+    "imagenPrincipal": "assets/productos/cuff-trep-dorado/cuff-trep-dorado-01.jpg",
+    "imagenes": [
+      "assets/productos/cuff-trep-dorado/cuff-trep-dorado-01.jpg",
+      "assets/productos/cuff-trep-dorado/cuff-trep-dorado-02.jpg",
+      "assets/productos/cuff-trep-dorado/cuff-trep-dorado-03.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "anillo-square",
+    "nombre": "Anillo Square",
+    "precio": "$15.000",
+    "descripcion": "Regulable.",
+    "material": "Acero Blanco",
+    "categoria": "Anillos",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/anillo-square/anillo-square-01.jpg",
+    "imagenes": [
+      "assets/productos/anillo-square/anillo-square-01.jpg",
+      "assets/productos/anillo-square/anillo-square-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "anillo-bull",
+    "nombre": "Anillo Bull",
+    "precio": "$15.000",
+    "descripcion": "Regulable.",
+    "material": "Acero Blanco",
+    "categoria": "Anillos",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/anillo-bull/anillo-bull-01.jpg",
+    "imagenes": [
+      "assets/productos/anillo-bull/anillo-bull-01.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "anillo-spiky",
+    "nombre": "Anillo Spiky",
+    "precio": "$15.000",
+    "descripcion": "Anillo de acero dorado.",
+    "material": "Acero Dorado",
+    "categoria": "Anillos",
+    "subcategoria": "Acero Dorado",
+    "imagenPrincipal": "assets/productos/anillo-spiky/anillo-spiky-01.jpg",
+    "imagenes": [
+      "assets/productos/anillo-spiky/anillo-spiky-01.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-moneda",
+    "nombre": "Collar Moneda",
+    "precio": "$14.500",
+    "descripcion": "Collar de gamuza, regulable.",
+    "material": "Gamuza",
+    "categoria": "Collares",
+    "subcategoria": "Gamuza",
+    "imagenPrincipal": "assets/productos/collar-moneda/collar-moneda-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-moneda/collar-moneda-01.jpg",
+      "assets/productos/collar-moneda/collar-moneda-02.jpg",
+      "assets/productos/collar-moneda/collar-moneda-03.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-amapola",
+    "nombre": "Collar Amapola",
+    "precio": "$14.500",
+    "descripcion": "Collar de gamuza, regulable.",
+    "material": "Gamuza",
+    "categoria": "Collares",
+    "subcategoria": "Gamuza",
+    "imagenPrincipal": "assets/productos/collar-amapola/collar-amapola-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-amapola/collar-amapola-01.jpg",
+      "assets/productos/collar-amapola/collar-amapola-02.jpg",
+      "assets/productos/collar-amapola/collar-amapola-03.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "choker-sun",
+    "nombre": "Choker Sun",
+    "precio": "$12.000",
+    "descripcion": "Choker de gamuza, regulable.",
+    "material": "Gamuza",
+    "categoria": "Collares",
+    "subcategoria": "Gamuza",
+    "imagenPrincipal": "assets/productos/choker-sun/choker-sun-01.jpg",
+    "imagenes": [
+      "assets/productos/choker-sun/choker-sun-01.jpg",
+      "assets/productos/choker-sun/choker-sun-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "choker-mid",
+    "nombre": "Choker Mid",
+    "precio": "$12.000",
+    "descripcion": "Choker de gamuza, regulable.",
+    "material": "Gamuza",
+    "categoria": "Collares",
+    "subcategoria": "Gamuza",
+    "imagenPrincipal": "assets/productos/choker-mid/choker-mid-01.jpg",
+    "imagenes": [
+      "assets/productos/choker-mid/choker-mid-01.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-kill",
+    "nombre": "Collar Kill",
+    "precio": "$15.000",
+    "descripcion": "Collar de acero quirúrgico.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Collares",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/collar-kill/collar-kill-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-kill/collar-kill-01.jpg",
+      "assets/productos/collar-kill/collar-kill-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-strike",
+    "nombre": "Collar Strike",
+    "precio": "$15.000",
+    "descripcion": "Collar de acero quirúrgico.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Collares",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/collar-strike/collar-strike-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-strike/collar-strike-01.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "cinturon-cow-marron",
+    "nombre": "Cinturón Cow Marrón",
+    "precio": "$14.500",
+    "descripcion": "Cinturón regulable.",
+    "material": "",
+    "categoria": "Cinturones",
+    "subcategoria": "",
+    "imagenPrincipal": "assets/productos/cinturon-cow-marron/cinturon-cow-marron-01.jpg",
+    "imagenes": [
+      "assets/productos/cinturon-cow-marron/cinturon-cow-marron-01.jpg",
+      "assets/productos/cinturon-cow-marron/cinturon-cow-marron-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "cinturon-cow-negro",
+    "nombre": "Cinturón Cow Negro",
+    "precio": "$14.500",
+    "descripcion": "Cinturón regulable.",
+    "material": "",
+    "categoria": "Cinturones",
+    "subcategoria": "",
+    "imagenPrincipal": "assets/productos/cinturon-cow-negro/cinturon-cow-negro-01.jpg",
+    "imagenes": [
+      "assets/productos/cinturon-cow-negro/cinturon-cow-negro-01.jpg",
+      "assets/productos/cinturon-cow-negro/cinturon-cow-negro-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-boot",
+    "nombre": "Collar Boot",
+    "precio": "$15.000",
+    "descripcion": "Cadena niquelada.",
+    "material": "Niquelado",
+    "categoria": "Collares",
+    "subcategoria": "Cadenas",
+    "imagenPrincipal": "assets/productos/collar-boot/collar-boot-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-boot/collar-boot-01.jpg",
+      "assets/productos/collar-boot/collar-boot-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-longy",
+    "nombre": "Collar Longy",
+    "precio": "$15.000",
+    "descripcion": "Cadena niquelada.",
+    "material": "Niquelado",
+    "categoria": "Collares",
+    "subcategoria": "Cadenas",
+    "imagenPrincipal": "assets/productos/collar-longy/collar-longy-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-longy/collar-longy-01.jpg",
+      "assets/productos/collar-longy/collar-longy-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-sunny",
+    "nombre": "Collar Sunny",
+    "precio": "$18.000",
+    "descripcion": "Cadena niquelada.",
+    "material": "Niquelado",
+    "categoria": "Collares",
+    "subcategoria": "Cadenas",
+    "imagenPrincipal": "assets/productos/collar-sunny/collar-sunny-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-sunny/collar-sunny-01.jpg",
+      "assets/productos/collar-sunny/collar-sunny-02.jpg",
+      "assets/productos/collar-sunny/collar-sunny-03.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-wills",
+    "nombre": "Collar Wills",
+    "precio": "$22.000",
+    "descripcion": "Collar de acero blanco.",
+    "material": "Acero Blanco",
+    "categoria": "Collares",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/collar-wills/collar-wills-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-wills/collar-wills-01.jpg",
+      "assets/productos/collar-wills/collar-wills-02.jpg",
+      "assets/productos/collar-wills/collar-wills-03.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-relicario",
+    "nombre": "Collar Relicario",
+    "precio": "$12.000",
+    "descripcion": "Relicario para poner fotos.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Collares",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/collar-relicario/collar-relicario-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-relicario/collar-relicario-01.jpg",
+      "assets/productos/collar-relicario/collar-relicario-02.jpg",
+      "assets/productos/collar-relicario/collar-relicario-03.jpg",
+      "assets/productos/collar-relicario/collar-relicario-04.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "choker-loop-mostacillas",
+    "nombre": "Choker Loop Mostacillas",
+    "precio": "$15.000",
+    "descripcion": "Choker de mostacillas plateadas, regulable.",
+    "material": "Mostacillas plateadas",
+    "categoria": "Collares",
+    "subcategoria": "Mostacillas plateadas",
+    "imagenPrincipal": "assets/productos/choker-loop-mostacillas/choker-loop-mostacillas-01.jpg",
+    "imagenes": [
+      "assets/productos/choker-loop-mostacillas/choker-loop-mostacillas-01.jpg",
+      "assets/productos/choker-loop-mostacillas/choker-loop-mostacillas-02.jpg",
+      "assets/productos/choker-loop-mostacillas/choker-loop-mostacillas-03.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-clingy",
+    "nombre": "Collar Clingy",
+    "precio": "$18.000",
+    "descripcion": "Collar de acero blanco.",
+    "material": "Acero Blanco",
+    "categoria": "Collares",
+    "subcategoria": "Acero Blanco",
+    "imagenPrincipal": "assets/productos/collar-clingy/collar-clingy-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-clingy/collar-clingy-01.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-ginny",
+    "nombre": "Collar Ginny",
+    "precio": "$18.000",
+    "descripcion": "Collar de acero quirúrgico.",
+    "material": "Acero Quirúrgico",
+    "categoria": "Collares",
+    "subcategoria": "Acero Quirúrgico",
+    "imagenPrincipal": "assets/productos/collar-ginny/collar-ginny-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-ginny/collar-ginny-01.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
 {
   "slug": "collar-ainoa-plateado",
   "nombre": "Collar Ainoa Plateado",

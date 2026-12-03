@@ -795,6 +795,38 @@ const BRUNA_DISCOUNT_CODE = "CYBER15";
 const BRUNA_DISCOUNT_ENABLED = true;
 
 const BRUNA_NEW_PRODUCT_SLUGS = [
+  "aros-bimba",
+  "aros-map",
+  "aros-hilly",
+  "aros-jill",
+  "aros-clik",
+  "aros-stark",
+  "aros-yin",
+  "aros-flopy-plateados",
+  "aros-gold",
+  "aros-hoja",
+  "cuff-trep-plateado",
+  "cuff-litt",
+  "cuff-trep-dorado",
+  "anillo-square",
+  "anillo-bull",
+  "anillo-spiky",
+  "collar-moneda",
+  "collar-amapola",
+  "choker-sun",
+  "choker-mid",
+  "collar-kill",
+  "collar-strike",
+  "cinturon-cow-marron",
+  "cinturon-cow-negro",
+  "collar-boot",
+  "collar-longy",
+  "collar-sunny",
+  "collar-wills",
+  "collar-relicario",
+  "choker-loop-mostacillas",
+  "collar-clingy",
+  "collar-ginny",
   "collar-ainoa-plateado",
   "collar-ainoa-negro",
   "choker-ballo",
@@ -1057,7 +1089,8 @@ function loadCart() {
         ? savedPrice
         : CART_PRICE_UPDATES[savedPrice] || savedPrice;
       const isCuff = /\/productos\/cuff-[^/]+\//.test(String(item.id || ""));
-      const originalPrice = previousPrice === 7500 ? 9000 : isCuff
+      const isDecemberCuff = /\/productos\/cuff-(trep-plateado|trep-dorado|litt)\//.test(String(item.id || ""));
+      const originalPrice = isDecemberCuff ? 8000 : previousPrice === 7500 ? 9000 : isCuff
         ? (String(item.id).includes("/productos/cuff-oxford/") ? 9500 : 8500)
         : item.priceRevision === CART_PRICE_REVISION
           ? previousPrice
