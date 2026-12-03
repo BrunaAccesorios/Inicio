@@ -158,11 +158,11 @@
     "material": "Acero Blanco",
     "categoria": "Aros",
     "subcategoria": "Acero Blanco",
-    "imagenPrincipal": "assets/productos/cuff-trep-plateado/cuff-trep-plateado-01.jpg",
+    "imagenPrincipal": "assets/productos/cuff-trep-plateado/cuff-trep-plateado-03.jpg",
     "imagenes": [
+      "assets/productos/cuff-trep-plateado/cuff-trep-plateado-03.jpg",
       "assets/productos/cuff-trep-plateado/cuff-trep-plateado-01.jpg",
-      "assets/productos/cuff-trep-plateado/cuff-trep-plateado-02.jpg",
-      "assets/productos/cuff-trep-plateado/cuff-trep-plateado-03.jpg"
+      "assets/productos/cuff-trep-plateado/cuff-trep-plateado-02.jpg"
     ],
     "whatsapp": "5491164282208"
   },
@@ -174,10 +174,10 @@
     "material": "Acero Blanco",
     "categoria": "Aros",
     "subcategoria": "Acero Blanco",
-    "imagenPrincipal": "assets/productos/cuff-litt/cuff-litt-01.jpg",
+    "imagenPrincipal": "assets/productos/cuff-litt/cuff-litt-02.jpg",
     "imagenes": [
-      "assets/productos/cuff-litt/cuff-litt-01.jpg",
-      "assets/productos/cuff-litt/cuff-litt-02.jpg"
+      "assets/productos/cuff-litt/cuff-litt-02.jpg",
+      "assets/productos/cuff-litt/cuff-litt-01.jpg"
     ],
     "whatsapp": "5491164282208"
   },
@@ -189,11 +189,11 @@
     "material": "Acero Dorado",
     "categoria": "Aros",
     "subcategoria": "Acero Dorado",
-    "imagenPrincipal": "assets/productos/cuff-trep-dorado/cuff-trep-dorado-01.jpg",
+    "imagenPrincipal": "assets/productos/cuff-trep-dorado/cuff-trep-dorado-03.jpg",
     "imagenes": [
+      "assets/productos/cuff-trep-dorado/cuff-trep-dorado-03.jpg",
       "assets/productos/cuff-trep-dorado/cuff-trep-dorado-01.jpg",
-      "assets/productos/cuff-trep-dorado/cuff-trep-dorado-02.jpg",
-      "assets/productos/cuff-trep-dorado/cuff-trep-dorado-03.jpg"
+      "assets/productos/cuff-trep-dorado/cuff-trep-dorado-02.jpg"
     ],
     "whatsapp": "5491164282208"
   },
