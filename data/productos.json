@@ -414,11 +414,11 @@
     "material": "Acero Blanco",
     "categoria": "Collares",
     "subcategoria": "Acero Blanco",
-    "imagenPrincipal": "assets/productos/collar-wills/collar-wills-01.jpg",
+    "imagenPrincipal": "assets/productos/collar-wills/collar-wills-03.jpg",
     "imagenes": [
+      "assets/productos/collar-wills/collar-wills-03.jpg",
       "assets/productos/collar-wills/collar-wills-01.jpg",
-      "assets/productos/collar-wills/collar-wills-02.jpg",
-      "assets/productos/collar-wills/collar-wills-03.jpg"
+      "assets/productos/collar-wills/collar-wills-02.jpg"
     ],
     "whatsapp": "5491164282208"
   },
