@@ -1,4 +1,19 @@
 [
+{
+  "slug": "aros-stark-dorado",
+  "nombre": "Aros Stark Dorado",
+  "precio": "$15.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Dorado",
+  "categoria": "Aros",
+  "subcategoria": "Acero Dorado",
+  "imagenPrincipal": "assets/productos/aros-stark-dorado/aros-stark-dorado-01.png",
+  "imagenes": [
+    "assets/productos/aros-stark-dorado/aros-stark-dorado-01.png",
+    "assets/productos/aros-stark-dorado/aros-stark-dorado-02.png"
+  ],
+  "whatsapp": "5491164282208"
+},
   {
     "slug": "aros-bimba",
     "nombre": "Aros Bimba",
