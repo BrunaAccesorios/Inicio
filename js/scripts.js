@@ -129,6 +129,19 @@ const BRUNA_HIDDEN_PRODUCT_SLUGS = [
 ];
 
 const BRUNA_OUT_OF_STOCK_SLUGS = [
+  "esclava-tiff-plateada",
+  "collar-cristal",
+  "cuff-spiral",
+  "cuff-viole",
+  "aros-paula",
+  "cuff-spice",
+  "pulsera-clean",
+  "collar-zoe-plateado",
+  "collar-xule",
+  "aros-bullet",
+  "anillo-clari",
+  "collar-anto-blanco",
+  "aros-pun",
   "pulsera-twist",
   "pulsera-chain-blanca",
   "collar-nina",
