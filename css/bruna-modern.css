@@ -616,7 +616,7 @@ body {
   align-items: flex-start;
   background:
     linear-gradient(135deg, rgba(16, 44, 99, 0.94), rgba(16, 44, 99, 0.72)),
-    url("../assets/productos/aros-drop-dorados/drop-dorados-03.jpg") center / cover;
+    url("../assets/optimized/a0f4c546b6efd2c5-600.webp") center / cover;
 }
 
 .bruna-promo-panel h2,
@@ -631,7 +631,7 @@ body {
   padding: 1.4rem;
   background:
     linear-gradient(0deg, rgba(16, 44, 99, 0.88), rgba(16, 44, 99, 0.35)),
-    url("../assets/marca/publi-04.jpg") center / cover;
+    url("../assets/optimized/be0e1faa8944a182-1600.webp") center / cover;
   color: #fff;
 }
 
@@ -644,7 +644,7 @@ body {
 .bruna-mini-banner-dark {
   background:
     linear-gradient(0deg, rgba(16, 44, 99, 0.92), rgba(16, 44, 99, 0.72)),
-    url("../assets/productos/aros-drop-dorados/drop-dorados-03.jpg") center / cover;
+    url("../assets/optimized/a0f4c546b6efd2c5-600.webp") center / cover;
 }
 
 .bruna-feature-carousel {
