@@ -1,4 +1,33 @@
 [
+  {
+    "slug": "collar-juana",
+    "nombre": "Collar Juana",
+    "precio": "$15.000",
+    "descripcion": "Cadena niquelada.",
+    "material": "Niquelado",
+    "categoria": "Collares",
+    "subcategoria": "Cadenas",
+    "imagenPrincipal": "assets/productos/collar-juana/collar-juana-01.png",
+    "imagenes": [
+      "assets/productos/collar-juana/collar-juana-01.png"
+    ],
+    "whatsapp": "5491164282208"
+  },
+  {
+    "slug": "collar-amapola-niquelado",
+    "nombre": "Collar Amapola",
+    "precio": "$15.000",
+    "descripcion": "Cadena niquelada.",
+    "material": "Niquelado",
+    "categoria": "Collares",
+    "subcategoria": "Cadenas",
+    "imagenPrincipal": "assets/productos/collar-amapola-niquelado/collar-amapola-niquelado-01.jpg",
+    "imagenes": [
+      "assets/productos/collar-amapola-niquelado/collar-amapola-niquelado-01.jpg",
+      "assets/productos/collar-amapola-niquelado/collar-amapola-niquelado-02.jpg"
+    ],
+    "whatsapp": "5491164282208"
+  },
 {
   "slug": "aros-stark-dorado",
   "nombre": "Aros Stark Dorado",
