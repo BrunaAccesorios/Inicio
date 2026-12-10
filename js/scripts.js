@@ -120,6 +120,8 @@ function normalizeCatalogCards() {
 normalizeCatalogCards();
 
 const BRUNA_HIDDEN_PRODUCT_SLUGS = [
+  "collar-amapola",
+  "collar-moneda",
   "pulsera-paris-plateada",
   "pulsera-paris-blanca",
   "pulsera-fuego",
@@ -129,6 +131,14 @@ const BRUNA_HIDDEN_PRODUCT_SLUGS = [
 ];
 
 const BRUNA_OUT_OF_STOCK_SLUGS = [
+  "cuff-litt",
+  "collar-ginny",
+  "choker-loop-mostacillas",
+  "corbatin-mimi",
+  "pulsera-lily-plateada",
+  "aros-fini",
+  "anillo-hojaldre",
+  "anillo-torzada",
   "esclava-tiff-plateada",
   "collar-cristal",
   "cuff-spiral",
@@ -142,7 +152,6 @@ const BRUNA_OUT_OF_STOCK_SLUGS = [
   "anillo-clari",
   "collar-anto-blanco",
   "aros-pun",
-  "pulsera-twist",
   "pulsera-chain-blanca",
   "collar-nina",
   "anillo-raw",
