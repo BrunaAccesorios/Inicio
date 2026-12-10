@@ -1089,6 +1089,7 @@ function saveCouponApplied(isApplied) {
 }
 
 const CART_PRICE_REVISION = "2026-11-02";
+const BRUNA_PRODUCT_PRICE_OVERRIDES = { "corbatin-tiana": 12000, "corbatin-julia": 12000, "argollitas-stella-grandes": 8000, "anillo-lima": 8000, "anillo-malibu": 8000 };
 const CART_PRICE_UPDATES = { 10000: 12000, 15000: 16500, 6000: 8000, 8000: 10000, 17000: 20000, 20000: 21500, 22000: 23500, 12000: 14500 };
 
 function loadCart() {
@@ -1108,11 +1109,12 @@ function loadCart() {
         : CART_PRICE_UPDATES[savedPrice] || savedPrice;
       const isCuff = /\/productos\/cuff-[^/]+\//.test(String(item.id || ""));
       const isDecemberCuff = /\/productos\/cuff-(trep-plateado|trep-dorado|litt)\//.test(String(item.id || ""));
-      const originalPrice = isDecemberCuff ? 8000 : previousPrice === 7500 ? 9000 : isCuff
+      const priceOverride = Object.entries(BRUNA_PRODUCT_PRICE_OVERRIDES).find(([slug]) => String(item.id || "").includes(`/productos/${slug}/`))?.[1];
+      const originalPrice = priceOverride || (isDecemberCuff ? 8000 : previousPrice === 7500 ? 9000 : isCuff
         ? (String(item.id).includes("/productos/cuff-oxford/") ? 9500 : 8500)
         : item.priceRevision === CART_PRICE_REVISION
           ? previousPrice
-          : ({ 9500: 10500, 9000: 10000 }[previousPrice] || previousPrice);
+          : ({ 9500: 10500, 9000: 10000 }[previousPrice] || previousPrice));
       return {
         ...item,
         priceRevision: CART_PRICE_REVISION,
