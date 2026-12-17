@@ -812,6 +812,13 @@ const BRUNA_DISCOUNT_CODE = "CYBER15";
 const BRUNA_DISCOUNT_ENABLED = true;
 
 const BRUNA_NEW_PRODUCT_SLUGS = [
+  "collar-heart",
+  "collar-torn",
+  "cuff-hill",
+  "cadena-fly",
+  "cadena-twin",
+  "collar-eye",
+  "cuff-sunny",
   "collar-juana",
   "collar-amapola-niquelado",
   "aros-stark-dorado",
@@ -1091,7 +1098,7 @@ function saveCouponApplied(isApplied) {
 }
 
 const CART_PRICE_REVISION = "2026-11-02";
-const BRUNA_PRODUCT_PRICE_OVERRIDES = { "corbatin-tiana": 12000, "corbatin-julia": 12000, "argollitas-stella-grandes": 8000, "anillo-lima": 8000, "anillo-malibu": 8000 };
+const BRUNA_PRODUCT_PRICE_OVERRIDES = { "cuff-hill": 9000, "cuff-sunny": 9000, "corbatin-tiana": 12000, "corbatin-julia": 12000, "argollitas-stella-grandes": 8000, "anillo-lima": 8000, "anillo-malibu": 8000 };
 const CART_PRICE_UPDATES = { 10000: 12000, 15000: 16500, 6000: 8000, 8000: 10000, 17000: 20000, 20000: 21500, 22000: 23500, 12000: 14500 };
 
 function loadCart() {

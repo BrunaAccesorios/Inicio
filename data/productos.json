@@ -1,4 +1,108 @@
 [
+{
+  "slug": "collar-heart",
+  "nombre": "Collar Heart",
+  "precio": "$18.000",
+  "material": "Acero Blanco",
+  "categoria": "Collares",
+  "descripcion": "Regulable.",
+  "imagenes": [
+    "assets/productos/collar-heart/collar-heart-01.jpg",
+    "assets/productos/collar-heart/collar-heart-02.jpg"
+  ],
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/productos/collar-heart/collar-heart-01.jpg",
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "collar-torn",
+  "nombre": "Collar Torn",
+  "precio": "$18.000",
+  "material": "Acero Blanco",
+  "categoria": "Collares",
+  "descripcion": "Regulable.",
+  "imagenes": [
+    "assets/productos/collar-torn/collar-torn-01.jpg",
+    "assets/productos/collar-torn/collar-torn-02.jpg"
+  ],
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/productos/collar-torn/collar-torn-01.jpg",
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cuff-hill",
+  "nombre": "Cuff Hill",
+  "precio": "$9.000",
+  "material": "Acero Blanco",
+  "categoria": "Aros",
+  "descripcion": "Aro a presión sin perforación.",
+  "imagenes": [
+    "assets/productos/cuff-hill/cuff-hill-01.jpg"
+  ],
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/productos/cuff-hill/cuff-hill-01.jpg",
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cadena-fly",
+  "nombre": "Cadena Fly",
+  "precio": "$15.000",
+  "material": "Niquelado",
+  "categoria": "Collares",
+  "descripcion": "Cadena niquelada.",
+  "imagenes": [
+    "assets/productos/cadena-fly/cadena-fly-01.jpg",
+    "assets/productos/cadena-fly/cadena-fly-02.jpg",
+    "assets/productos/cadena-fly/cadena-fly-03.jpg"
+  ],
+  "subcategoria": "Cadenas",
+  "imagenPrincipal": "assets/productos/cadena-fly/cadena-fly-01.jpg",
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cadena-twin",
+  "nombre": "Cadena Twin",
+  "precio": "$15.000",
+  "material": "Niquelado",
+  "categoria": "Collares",
+  "descripcion": "Cadena niquelada.",
+  "imagenes": [
+    "assets/productos/cadena-twin/cadena-twin-01.jpg"
+  ],
+  "subcategoria": "Cadenas",
+  "imagenPrincipal": "assets/productos/cadena-twin/cadena-twin-01.jpg",
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "collar-eye",
+  "nombre": "Collar Eye",
+  "precio": "$15.000",
+  "material": "Acero Quirúrgico",
+  "categoria": "Collares",
+  "descripcion": "Collar de acero quirúrgico.",
+  "imagenes": [
+    "assets/productos/collar-eye/collar-eye-01.jpg",
+    "assets/productos/collar-eye/collar-eye-02.jpg"
+  ],
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/productos/collar-eye/collar-eye-01.jpg",
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cuff-sunny",
+  "nombre": "Cuff Sunny",
+  "precio": "$9.000",
+  "material": "Acero Dorado",
+  "categoria": "Aros",
+  "descripcion": "Aro a presión sin perforación.",
+  "imagenes": [
+    "assets/productos/cuff-sunny/cuff-sunny-01.jpg"
+  ],
+  "subcategoria": "Acero Dorado",
+  "imagenPrincipal": "assets/productos/cuff-sunny/cuff-sunny-01.jpg",
+  "whatsapp": "5491164282208"
+},
+
   {
     "slug": "collar-juana",
     "nombre": "Collar Juana",
