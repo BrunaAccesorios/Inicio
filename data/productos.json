@@ -348,7 +348,7 @@
   {
     "slug": "anillo-square",
     "nombre": "Anillo Square",
-    "precio": "$15.000",
+    "precio": "$13.500",
     "descripcion": "Regulable.",
     "material": "Acero Blanco",
     "categoria": "Anillos",
@@ -363,7 +363,7 @@
   {
     "slug": "anillo-bull",
     "nombre": "Anillo Bull",
-    "precio": "$15.000",
+    "precio": "$13.500",
     "descripcion": "Regulable.",
     "material": "Acero Blanco",
     "categoria": "Anillos",
@@ -557,7 +557,7 @@
   {
     "slug": "collar-wills",
     "nombre": "Collar Wills",
-    "precio": "$22.000",
+    "precio": "$20.000",
     "descripcion": "Collar de acero blanco.",
     "material": "Acero Blanco",
     "categoria": "Collares",

@@ -1098,7 +1098,7 @@ function saveCouponApplied(isApplied) {
 }
 
 const CART_PRICE_REVISION = "2026-11-02";
-const BRUNA_PRODUCT_PRICE_OVERRIDES = { "cuff-hill": 9000, "cuff-sunny": 9000, "corbatin-tiana": 12000, "corbatin-julia": 12000, "argollitas-stella-grandes": 8000, "anillo-lima": 8000, "anillo-malibu": 8000 };
+const BRUNA_PRODUCT_PRICE_OVERRIDES = { "collar-amorfa": 20000, "collar-telly": 20000, "collar-wills": 20000, "collar-cadbu": 20000, "collar-cora": 20000, "collar-celia": 20000, "collar-helly-dorado": 20000, "anillo-bullet": 13500, "anillo-tina": 13500, "anillo-spike-dorado": 13500, "anillo-wax": 13500, "anillo-strike": 13500, "anillo-kuper": 13500, "anillo-biggy": 13500, "anillo-spike-plateado": 13500, "anillo-square": 13500, "anillo-bull": 13500, "cuff-hill": 9000, "cuff-sunny": 9000, "corbatin-tiana": 12000, "corbatin-julia": 12000, "argollitas-stella-grandes": 8000, "anillo-lima": 8000, "anillo-malibu": 8000 };
 const CART_PRICE_UPDATES = { 10000: 12000, 15000: 16500, 6000: 8000, 8000: 10000, 17000: 20000, 20000: 21500, 22000: 23500, 12000: 14500 };
 
 function loadCart() {
