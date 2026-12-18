@@ -1,5 +1,611 @@
 [
 {
+  "slug": "aros-petra",
+  "nombre": "Aros Petra",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Aros",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/b1d8ac03cb8dffaa-1400.webp",
+  "imagenes": [
+    "assets/optimized/b1d8ac03cb8dffaa-1400.webp",
+    "assets/optimized/269e875aab9b0c3b-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-heart",
+  "nombre": "Aros Heart",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Aros",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/de8f00242550877c-1400.webp",
+  "imagenes": [
+    "assets/optimized/de8f00242550877c-1400.webp",
+    "assets/optimized/690993b5bf46e0f9-1400.webp",
+    "assets/optimized/0e3c4b22ae653f75-1400.webp",
+    "assets/optimized/b2670fe9236c8531-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-marga",
+  "nombre": "Aros Marga",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Aros",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/d492a21941b9f4e7-1400.webp",
+  "imagenes": [
+    "assets/optimized/d492a21941b9f4e7-1400.webp",
+    "assets/optimized/00c43f26b0e05e32-1400.webp",
+    "assets/optimized/5e0c0e788d023a96-1400.webp",
+    "assets/optimized/efe5972eedb498f7-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-valley",
+  "nombre": "Aros Valley",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Aros",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/6c33e0b3ba507f0c-1400.webp",
+  "imagenes": [
+    "assets/optimized/6c33e0b3ba507f0c-1400.webp",
+    "assets/optimized/241ba28319b57a89-1400.webp",
+    "assets/optimized/ab6105b84f10f8de-1400.webp",
+    "assets/optimized/fbfd00e9a9c3aa9a-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-ines",
+  "nombre": "Aros Ines",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Aros",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/554585d717197c62-1400.webp",
+  "imagenes": [
+    "assets/optimized/554585d717197c62-1400.webp",
+    "assets/optimized/df2fdfd0705ab1ad-1400.webp",
+    "assets/optimized/e09ee53263aa9900-1400.webp",
+    "assets/optimized/e7a96ae935b92991-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-blu",
+  "nombre": "Aros Blu",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Blanco",
+  "categoria": "Aros",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/03aee8ac4272d52a-1400.webp",
+  "imagenes": [
+    "assets/optimized/03aee8ac4272d52a-1400.webp",
+    "assets/optimized/e7d9aad957d6de18-1400.webp",
+    "assets/optimized/4e00314c8be88fd4-1400.webp",
+    "assets/optimized/bf386c6bbe501cdc-1400.webp",
+    "assets/optimized/751bfdb59429cb44-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-roma",
+  "nombre": "Aros Roma",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Blanco",
+  "categoria": "Aros",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/0551118e84642d1f-1400.webp",
+  "imagenes": [
+    "assets/optimized/0551118e84642d1f-1400.webp",
+    "assets/optimized/19622fec714865db-1400.webp",
+    "assets/optimized/494355bcd80fa098-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-leaf-plateados",
+  "nombre": "Aros Leaf Plateados",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Blanco",
+  "categoria": "Aros",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/72810a329ee97edf-1400.webp",
+  "imagenes": [
+    "assets/optimized/72810a329ee97edf-1400.webp",
+    "assets/optimized/1d4f3fcf8678ba31-1400.webp",
+    "assets/optimized/29ed58d972311b88-1400.webp",
+    "assets/optimized/c26aef501feee255-1400.webp",
+    "assets/optimized/860dc8865d704758-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-flor",
+  "nombre": "Aros Flor",
+  "precio": "$8.000",
+  "descripcion": "Aros de acero dorado.",
+  "material": "Acero Dorado",
+  "categoria": "Aros",
+  "subcategoria": "Acero Dorado",
+  "imagenPrincipal": "assets/optimized/bc93a536a746dab4-1400.webp",
+  "imagenes": [
+    "assets/optimized/bc93a536a746dab4-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-leaf-dorados",
+  "nombre": "Aros Leaf Dorados",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Dorado",
+  "categoria": "Aros",
+  "subcategoria": "Acero Dorado",
+  "imagenPrincipal": "assets/optimized/ad429a83374c2f26-1400.webp",
+  "imagenes": [
+    "assets/optimized/ad429a83374c2f26-1400.webp",
+    "assets/optimized/033e6246f838e9bc-1400.webp",
+    "assets/optimized/9344fd113bf6594c-1400.webp",
+    "assets/optimized/94c90c9c4928485c-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-lock",
+  "nombre": "Aros Lock",
+  "precio": "$12.000",
+  "descripcion": "Aros con función clic.",
+  "material": "Acero Dorado",
+  "categoria": "Aros",
+  "subcategoria": "Acero Dorado",
+  "imagenPrincipal": "assets/optimized/9c175a935567a9fe-1400.webp",
+  "imagenes": [
+    "assets/optimized/9c175a935567a9fe-1400.webp",
+    "assets/optimized/f1b23293f7d3c195-1400.webp",
+    "assets/optimized/35633dcf1db6a668-1400.webp",
+    "assets/optimized/764ba8e4ec5f58d8-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "pulsera-ava",
+  "nombre": "Pulsera Ava",
+  "precio": "$12.000",
+  "descripcion": "Pulsera regulable.",
+  "material": "Acero Blanco",
+  "categoria": "Pulseras",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/a462b1fd02ad4058-1400.webp",
+  "imagenes": [
+    "assets/optimized/a462b1fd02ad4058-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "pulsera-grif",
+  "nombre": "Pulsera Grif",
+  "precio": "$12.000",
+  "descripcion": "Pulsera regulable.",
+  "material": "Acero Blanco",
+  "categoria": "Pulseras",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/6cc3a00542ec5263-1400.webp",
+  "imagenes": [
+    "assets/optimized/6cc3a00542ec5263-1400.webp",
+    "assets/optimized/4871b799bb0bc8b0-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "pulsera-thunder",
+  "nombre": "Pulsera Thunder",
+  "precio": "$12.000",
+  "descripcion": "Pulsera regulable.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Pulseras",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/9eaa214d3c8f568c-1400.webp",
+  "imagenes": [
+    "assets/optimized/9eaa214d3c8f568c-1400.webp",
+    "assets/optimized/7b80a6f5d3fcb05d-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "pulsera-ginny",
+  "nombre": "Pulsera Ginny",
+  "precio": "$12.000",
+  "descripcion": "Pulsera regulable.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Pulseras",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/503a6f32e02137c8-1400.webp",
+  "imagenes": [
+    "assets/optimized/503a6f32e02137c8-1400.webp",
+    "assets/optimized/0a1cec3f5bce317b-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "pulsera-twist-dorada",
+  "nombre": "Pulsera Twist Dorada",
+  "precio": "$12.000",
+  "descripcion": "Pulsera regulable.",
+  "material": "Acero Dorado",
+  "categoria": "Pulseras",
+  "subcategoria": "Acero Dorado",
+  "imagenPrincipal": "assets/optimized/33e9fb8e2753e54b-1400.webp",
+  "imagenes": [
+    "assets/optimized/33e9fb8e2753e54b-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "collar-chief",
+  "nombre": "Collar Chief",
+  "precio": "$18.000",
+  "descripcion": "Collar estilo corbatero.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Collares",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/c4f82a5ab6e6cf6c-1400.webp",
+  "imagenes": [
+    "assets/optimized/c4f82a5ab6e6cf6c-1400.webp",
+    "assets/optimized/2d5d9609dda3d1c0-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "collar-hilton-plateado",
+  "nombre": "Collar Hilton Plateado",
+  "precio": "$18.000",
+  "descripcion": "Collar estilo corbatero.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Collares",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/3d7dee9fe8c71663-1400.webp",
+  "imagenes": [
+    "assets/optimized/3d7dee9fe8c71663-1400.webp",
+    "assets/optimized/b9e35d6317b3d94b-1400.webp",
+    "assets/optimized/1f51e95cc196028f-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "collar-hilton-dorado",
+  "nombre": "Collar Hilton Dorado",
+  "precio": "$18.000",
+  "descripcion": "Collar estilo corbatero.",
+  "material": "Acero Dorado",
+  "categoria": "Collares",
+  "subcategoria": "Acero Dorado",
+  "imagenPrincipal": "assets/optimized/026a788aadd9068d-1400.webp",
+  "imagenes": [
+    "assets/optimized/026a788aadd9068d-1400.webp",
+    "assets/optimized/9be7ec81440e6605-1400.webp",
+    "assets/optimized/354fc05bd3c661e2-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "collar-ginny-blanco",
+  "nombre": "Collar Ginny Blanco",
+  "precio": "$18.000",
+  "descripcion": "Collar regulable.",
+  "material": "Acero Blanco",
+  "categoria": "Collares",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/79a2b37c012c4ab7-1400.webp",
+  "imagenes": [
+    "assets/optimized/79a2b37c012c4ab7-1400.webp",
+    "assets/optimized/6f7465ac324def6b-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cuff-dot",
+  "nombre": "Cuff Dot",
+  "precio": "$8.000",
+  "descripcion": "Cuff regulable. Aro a presión sin perforación.",
+  "categoria": "Aros",
+  "subcategoria": "Cuff",
+  "imagenPrincipal": "assets/optimized/656a87eb07b4f118-1400.webp",
+  "imagenes": [
+    "assets/optimized/656a87eb07b4f118-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cuff-dimmy",
+  "nombre": "Cuff Dimmy",
+  "precio": "$8.000",
+  "descripcion": "Cuff regulable. Aro a presión sin perforación.",
+  "categoria": "Aros",
+  "subcategoria": "Cuff",
+  "imagenPrincipal": "assets/optimized/bbb89792ac15570c-1400.webp",
+  "imagenes": [
+    "assets/optimized/bbb89792ac15570c-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cuff-sunny-plateado",
+  "nombre": "Cuff Sunny Plateado",
+  "precio": "$8.000",
+  "descripcion": "Cuff regulable. Aro a presión sin perforación.",
+  "categoria": "Aros",
+  "subcategoria": "Cuff",
+  "imagenPrincipal": "assets/optimized/01954a5cb58f2897-1400.webp",
+  "imagenes": [
+    "assets/optimized/01954a5cb58f2897-1400.webp",
+    "assets/optimized/37bb0d8dc155a980-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cuff-glo",
+  "nombre": "Cuff Glo",
+  "precio": "$8.000",
+  "descripcion": "Cuff regulable. Aro a presión sin perforación.",
+  "categoria": "Aros",
+  "subcategoria": "Cuff",
+  "imagenPrincipal": "assets/optimized/03a0620c2e3ceae8-1400.webp",
+  "imagenes": [
+    "assets/optimized/03a0620c2e3ceae8-1400.webp",
+    "assets/optimized/8033c05f5a933936-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cuff-cruz",
+  "nombre": "Cuff Cruz",
+  "precio": "$8.000",
+  "descripcion": "Cuff regulable. Aro a presión sin perforación.",
+  "categoria": "Aros",
+  "subcategoria": "Cuff",
+  "imagenPrincipal": "assets/optimized/7a25ae4872907a20-1400.webp",
+  "imagenes": [
+    "assets/optimized/7a25ae4872907a20-1400.webp",
+    "assets/optimized/775b249744b5df39-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "cuff-com",
+  "nombre": "Cuff Com",
+  "precio": "$8.000",
+  "descripcion": "Cuff regulable. Aro a presión sin perforación.",
+  "categoria": "Aros",
+  "subcategoria": "Cuff",
+  "imagenPrincipal": "assets/optimized/e9e9acc00c309fd8-1400.webp",
+  "imagenes": [
+    "assets/optimized/e9e9acc00c309fd8-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "collar-wing",
+  "nombre": "Collar Wing",
+  "precio": "$15.000",
+  "descripcion": "Cadena niquelada.",
+  "material": "Niquelado",
+  "categoria": "Collares",
+  "subcategoria": "Cadenas",
+  "imagenPrincipal": "assets/optimized/e2ce39ac03fc2e9c-1400.webp",
+  "imagenes": [
+    "assets/optimized/e2ce39ac03fc2e9c-1400.webp",
+    "assets/optimized/100afa71e54ae3c2-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "choker-roma-marron",
+  "nombre": "Choker Roma Marrón",
+  "precio": "$10.000",
+  "descripcion": "Choker de gamuza marrón, regulable.",
+  "material": "Gamuza",
+  "categoria": "Collares",
+  "subcategoria": "Gamuza",
+  "imagenPrincipal": "assets/optimized/3c4216aa2d7d58eb-1400.webp",
+  "imagenes": [
+    "assets/optimized/3c4216aa2d7d58eb-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "choker-klop",
+  "nombre": "Choker Klop",
+  "precio": "$10.000",
+  "descripcion": "Choker de gamuza marrón, regulable.",
+  "material": "Gamuza",
+  "categoria": "Collares",
+  "subcategoria": "Gamuza",
+  "imagenPrincipal": "assets/optimized/5993c567e0e727c6-1400.webp",
+  "imagenes": [
+    "assets/optimized/5993c567e0e727c6-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-sole",
+  "nombre": "Anillo Sole",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Blanco",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/6225158dc873e5f5-1400.webp",
+  "imagenes": [
+    "assets/optimized/6225158dc873e5f5-1400.webp",
+    "assets/optimized/2217d5b003b7f5d3-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-rita-plateado",
+  "nombre": "Anillo Rita Plateado",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Blanco",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/6a240d4cfc1926a5-1400.webp",
+  "imagenes": [
+    "assets/optimized/6a240d4cfc1926a5-1400.webp",
+    "assets/optimized/7b91d0e731553874-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-oval",
+  "nombre": "Anillo Oval",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Blanco",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/51b9c1d956fa8681-1400.webp",
+  "imagenes": [
+    "assets/optimized/51b9c1d956fa8681-1400.webp",
+    "assets/optimized/6ec09a4a544ca15b-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-mata",
+  "nombre": "Anillo Mata",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Blanco",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/43dbc6535888cd2e-1400.webp",
+  "imagenes": [
+    "assets/optimized/43dbc6535888cd2e-1400.webp",
+    "assets/optimized/e2a232a5ab658b17-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-light",
+  "nombre": "Anillo Light",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Blanco",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Blanco",
+  "imagenPrincipal": "assets/optimized/b3d319c098797c9e-1400.webp",
+  "imagenes": [
+    "assets/optimized/b3d319c098797c9e-1400.webp",
+    "assets/optimized/86a9613977bc49b1-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-prepy",
+  "nombre": "Anillo Prepy",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/b491fb4d29f66349-1400.webp",
+  "imagenes": [
+    "assets/optimized/b491fb4d29f66349-1400.webp",
+    "assets/optimized/ed933ee8843bd1bf-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-seven",
+  "nombre": "Anillo Seven",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/9837943ee5a2df63-1400.webp",
+  "imagenes": [
+    "assets/optimized/9837943ee5a2df63-1400.webp",
+    "assets/optimized/4383fad6c1dab75e-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-simone-plateado",
+  "nombre": "Anillo Simone Plateado",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/36d849de433d8bae-1400.webp",
+  "imagenes": [
+    "assets/optimized/36d849de433d8bae-1400.webp",
+    "assets/optimized/ed2c8a6fa9861304-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-spiky-plateado",
+  "nombre": "Anillo Spiky Plateado",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/e0ef6c9620d83eb8-1400.webp",
+  "imagenes": [
+    "assets/optimized/e0ef6c9620d83eb8-1400.webp",
+    "assets/optimized/8fdca88d93640f4d-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "anillo-yard",
+  "nombre": "Anillo Yard",
+  "precio": "$13.000",
+  "descripcion": "Anillo regulable.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Anillos",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/6bf5af3b9e473834-1400.webp",
+  "imagenes": [
+    "assets/optimized/6bf5af3b9e473834-1400.webp",
+    "assets/optimized/af28f5105910deac-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "pistola-abridor",
+  "nombre": "Pistola Abridor",
+  "precio": "$3.000",
+  "descripcion": "Pistola manual de perforación de aro, de único uso. Incluye aro abridor de acero quirúrgico.",
+  "categoria": "Aros",
+  "subcategoria": "Abridores",
+  "imagenPrincipal": "assets/optimized/9ee99ee73d0bccb4-1400.webp",
+  "imagenes": [
+    "assets/optimized/9ee99ee73d0bccb4-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+
+{
   "slug": "collar-heart",
   "nombre": "Collar Heart",
   "precio": "$18.000",
