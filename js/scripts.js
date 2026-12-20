@@ -168,7 +168,6 @@ const BRUNA_OUT_OF_STOCK_SLUGS = [
   "pulsera-aqua",
   "esclava-ser",
   "choker-estrella",
-  "set-x3-amalfi",
   "anillo-tolo",
   "pulsera-anita",
   "anillo-ivory",
@@ -796,6 +795,9 @@ const BRUNA_DISCOUNT_CODE = "CYBER15";
 const BRUNA_DISCOUNT_ENABLED = true;
 
 const BRUNA_NEW_PRODUCT_SLUGS = [
+  "collar-love",
+  "set-x3-amalfi",
+  "aros-chain",
   "aros-petra",
   "aros-heart",
   "aros-marga",
@@ -978,7 +980,6 @@ const BRUNA_NEW_PRODUCT_SLUGS = [
   "aros-anto-plateados",
   "aros-patria",
   "aros-paula",
-  "set-x3-amalfi",
   "aros-tiff-plateados",
   "aros-tri",
   "aros-venecia",
@@ -1120,7 +1121,7 @@ function saveCouponApplied(isApplied) {
 }
 
 const CART_PRICE_REVISION = "2026-11-02";
-const BRUNA_PRODUCT_PRICE_OVERRIDES = {"collar-amorfa":20000,"collar-telly":20000,"collar-wills":20000,"collar-cadbu":20000,"collar-cora":20000,"collar-celia":20000,"collar-helly-dorado":20000,"anillo-bullet":13500,"anillo-tina":13500,"anillo-spike-dorado":13500,"anillo-wax":13500,"anillo-strike":13500,"anillo-kuper":13500,"anillo-biggy":13500,"anillo-spike-plateado":13500,"anillo-square":13500,"anillo-bull":13500,"cuff-hill":9000,"cuff-sunny":9000,"corbatin-tiana":12000,"corbatin-julia":12000,"argollitas-stella-grandes":8000,"anillo-lima":8000,"anillo-malibu":8000,"aros-petra":12000,"aros-heart":12000,"aros-marga":12000,"aros-valley":12000,"aros-ines":12000,"aros-blu":12000,"aros-roma":12000,"aros-leaf-plateados":12000,"aros-flor":8000,"aros-leaf-dorados":12000,"aros-lock":12000,"pulsera-ava":12000,"pulsera-grif":12000,"pulsera-thunder":12000,"pulsera-ginny":12000,"pulsera-twist-dorada":12000,"collar-chief":18000,"collar-hilton-plateado":18000,"collar-hilton-dorado":18000,"collar-ginny-blanco":18000,"cuff-dot":8000,"cuff-dimmy":8000,"cuff-sunny-plateado":8000,"cuff-glo":8000,"cuff-cruz":8000,"cuff-com":8000,"collar-wing":15000,"choker-roma-marron":10000,"choker-klop":10000,"anillo-sole":13000,"anillo-rita-plateado":13000,"anillo-oval":13000,"anillo-mata":13000,"anillo-light":13000,"anillo-prepy":13000,"anillo-seven":13000,"anillo-simone-plateado":13000,"anillo-spiky-plateado":13000,"anillo-yard":13000,"pistola-abridor":3000};
+const BRUNA_PRODUCT_PRICE_OVERRIDES = {"collar-amorfa":20000,"collar-telly":20000,"collar-wills":20000,"collar-cadbu":20000,"collar-cora":20000,"collar-celia":20000,"collar-helly-dorado":20000,"anillo-bullet":13500,"anillo-tina":13500,"anillo-spike-dorado":13500,"anillo-wax":13500,"anillo-strike":13500,"anillo-kuper":13500,"anillo-biggy":13500,"anillo-spike-plateado":13500,"anillo-square":13500,"anillo-bull":13500,"cuff-hill":9000,"cuff-sunny":9000,"corbatin-tiana":12000,"corbatin-julia":12000,"argollitas-stella-grandes":8000,"anillo-lima":8000,"anillo-malibu":8000,"aros-petra":12000,"aros-heart":12000,"aros-marga":12000,"aros-valley":12000,"aros-ines":12000,"aros-blu":12000,"aros-roma":12000,"aros-leaf-plateados":12000,"aros-flor":8000,"aros-leaf-dorados":12000,"aros-lock":12000,"pulsera-ava":12000,"pulsera-grif":12000,"pulsera-thunder":12000,"pulsera-ginny":12000,"pulsera-twist-dorada":12000,"collar-chief":18000,"collar-hilton-plateado":18000,"collar-hilton-dorado":18000,"collar-ginny-blanco":18000,"cuff-dot":8000,"cuff-dimmy":8000,"cuff-sunny-plateado":8000,"cuff-glo":8000,"cuff-cruz":8000,"cuff-com":8000,"collar-wing":15000,"choker-roma-marron":10000,"choker-klop":10000,"anillo-sole":13000,"anillo-rita-plateado":13000,"anillo-oval":13000,"anillo-mata":13000,"anillo-light":13000,"anillo-prepy":13000,"anillo-seven":13000,"anillo-simone-plateado":13000,"anillo-spiky-plateado":13000,"anillo-yard":13000,"pistola-abridor":3000,"collar-love":15000,"set-x3-amalfi":15000,"aros-chain":10000};
 const CART_PRICE_UPDATES = { 10000: 12000, 15000: 16500, 6000: 8000, 8000: 10000, 17000: 20000, 20000: 21500, 22000: 23500, 12000: 14500 };
 
 function loadCart() {

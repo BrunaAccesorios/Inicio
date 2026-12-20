@@ -1,5 +1,48 @@
 [
 {
+  "slug": "collar-love",
+  "nombre": "Collar Love",
+  "precio": "$15.000",
+  "descripcion": "Dije con un conjunto de tres corazones: dorado, rojo y con brillos.",
+  "material": "Acero Dorado",
+  "categoria": "Collares",
+  "subcategoria": "Acero Dorado",
+  "imagenPrincipal": "assets/optimized/fb9f4331878ab736-1400.webp",
+  "imagenes": [
+    "assets/optimized/fb9f4331878ab736-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "set-x3-amalfi",
+  "nombre": "Set Amalfi x3",
+  "precio": "$15.000",
+  "descripcion": "Set de 3 aros individuales: una unidad de cada aro.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Aros",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/0b28c876c75ef780-1400.webp",
+  "imagenes": [
+    "assets/optimized/0b28c876c75ef780-1400.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+{
+  "slug": "aros-chain",
+  "nombre": "Aros Chain",
+  "precio": "$10.000",
+  "descripcion": "Conjunto de dos aros de brillo unidos por una cadena.",
+  "material": "Acero Quirúrgico",
+  "categoria": "Aros",
+  "subcategoria": "Acero Quirúrgico",
+  "imagenPrincipal": "assets/optimized/0266097711c81011-932.webp",
+  "imagenes": [
+    "assets/optimized/0266097711c81011-932.webp"
+  ],
+  "whatsapp": "5491164282208"
+},
+
+{
   "slug": "aros-petra",
   "nombre": "Aros Petra",
   "precio": "$12.000",
